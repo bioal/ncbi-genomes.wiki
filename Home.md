@@ -9,3 +9,7 @@ disown
 ```
 c assembly_summary_refseq.txt l sed 1,2d l cut -f25 l sort l uniq -c > group
 ```
+
+```
+c assembly_summary_refseq.txt l p '$F[24] =~ /vertebrate|plant|fungi|protozoa/ and print' > eukaryotes
+```
