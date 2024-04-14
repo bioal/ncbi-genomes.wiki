@@ -1,5 +1,3 @@
-Welcome to the ncbi-genomes wiki!
-
 ```
 go data
 update_assembly ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/assembly_summary_refseq.txt > log 2> err &
@@ -17,4 +15,8 @@ c assembly_summary_refseq.txt l p '$F[24] eq "vertebrate_mammalian" and print' >
 
 ```
 ref eukaryota > eukaryota.jsonl
+```
+
+```
+for i in $(c ../eukaryotes l cut -f 20); do get_GCF.pl $i; done
 ```
