@@ -35,6 +35,8 @@ c assembly_summary_refseq.txt l p '$F[24] eq "vertebrate_mammalian" and print' >
 ref eukaryota > eukaryota.jsonl
 ```
 
+### Download proteomes
+
 ```
 for i in $(c ../eukaryotes l cut -f 20); do get_GCF.pl $i; done
 ```
