@@ -20,6 +20,8 @@ $ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz > gene_orthol
 $ disown
 ```
 
+### Extract subsets
+
 ```
 c assembly_summary_refseq.txt l sed 1,2d l cut -f25 l sort l uniq -c > group
 ```
