@@ -1,7 +1,23 @@
+### Get updated information
+
 ```
-go data
-update_assembly ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/assembly_summary_refseq.txt > log 2> err &
-disown
+$ go data
+$ update_assembly ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/assembly_summary_refseq.txt > log 2> err &
+$ disown
+```
+
+```
+$ go ~/github/dbcls/ncbigene-rdf/data
+$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz > gene_info.log 2> gene_info.err &
+$ disown
+$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene2refseq.gz > gene2refseq.log 2> gene2refseq.err &
+$ disown
+```
+
+```
+$ ~/github/dbcls/ncbi-orthologs-rdf/data
+$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz > gene_orthologs.log 2> gene_orthologs.err  &
+$ disown
 ```
 
 ```
