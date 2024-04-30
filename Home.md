@@ -31,6 +31,8 @@ c assembly_summary_refseq.txt l p '$F[24] =~ /vertebrate|plant|fungi|protozoa/ a
 c assembly_summary_refseq.txt l p '$F[24] eq "vertebrate_mammalian" and print' > vertebrate_mammalian
 ```
 
+### Get metadata
+
 ```
 ref eukaryota > eukaryota.jsonl
 ```
