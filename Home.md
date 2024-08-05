@@ -23,6 +23,11 @@ $ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz > gene_orthol
 $ disown
 ```
 
+```
+$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene2refseq.gz > gene2refseq.log 2> gene2refseq.err &
+$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz > gene2pubmed.log 2> gene2pubmed.err &
+```
+
 ### Extract subsets
 
 ```
