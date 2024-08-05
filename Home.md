@@ -14,6 +14,8 @@ $ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz > gene_info.log 2>
 $ disown
 $ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene2refseq.gz > gene2refseq.log 2> gene2refseq.err &
 $ disown
+$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz > gene2pubmed.log 2> gene2pubmed.err &
+$ disown
 ```
 
 orthologs
@@ -21,11 +23,6 @@ orthologs
 $ ~/github/dbcls/ncbi-orthologs-rdf/data
 $ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz > gene_orthologs.log 2> gene_orthologs.err  &
 $ disown
-```
-
-```
-$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene2refseq.gz > gene2refseq.log 2> gene2refseq.err &
-$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz > gene2pubmed.log 2> gene2pubmed.err &
 ```
 
 ### Extract subsets
