@@ -1,11 +1,13 @@
 ### Get updated information
 
+genome
 ```
 $ go data
 $ update_assembly ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/assembly_summary_refseq.txt > log 2> err &
 $ disown
 ```
 
+ncbigene
 ```
 $ go ~/github/dbcls/ncbigene-rdf/data
 $ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz > gene_info.log 2> gene_info.err &
@@ -14,6 +16,7 @@ $ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene2refseq.gz > gene2refseq.lo
 $ disown
 ```
 
+orthologs
 ```
 $ ~/github/dbcls/ncbi-orthologs-rdf/data
 $ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz > gene_orthologs.log 2> gene_orthologs.err  &
