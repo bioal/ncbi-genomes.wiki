@@ -2,26 +2,23 @@
 
 genome
 ```
-$ go data
-$ update_assembly ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/assembly_summary_refseq.txt > log 2> err &
+$ go data/ncbi-genomes/
+$ update_ncbi ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/assembly_summary_refseq.txt > update_assembly.log 2> update_assembly.err &
 $ disown
 ```
 
 ncbigene
 ```
-$ go ~/github/dbcls/ncbigene-rdf/data
-$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz > gene_info.log 2> gene_info.err &
-$ disown
-$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene2refseq.gz > gene2refseq.log 2> gene2refseq.err &
-$ disown
-$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz > gene2pubmed.log 2> gene2pubmed.err &
+$ go data/ncbigene/
+$ update_ncbi ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz > update_gene_info.log 2> update_gene_info.err &
+$ update_ncbi ftp.ncbi.nlm.nih.gov/gene/DATA/gene2refseq.gz > update_gene2refseq.log 2> update_gene2refseq.err &
+$ update_ncbi ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz > update_gene2pubmed.log 2> update_gene2pubmed.err &
 $ disown
 ```
 
 orthologs
 ```
-$ ~/github/dbcls/ncbi-orthologs-rdf/data
-$ update_assembly ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz > gene_orthologs.log 2> gene_orthologs.err  &
+$ update_ncbi ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz > update_gene_orthologs.log 2> update_gene_orthologs.err  &
 $ disown
 ```
 
