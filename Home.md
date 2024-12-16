@@ -13,11 +13,6 @@ $ go data/ncbigene/
 $ update_ncbi ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz > update_gene_info.log 2> update_gene_info.err &
 $ update_ncbi ftp.ncbi.nlm.nih.gov/gene/DATA/gene2refseq.gz > update_gene2refseq.log 2> update_gene2refseq.err &
 $ update_ncbi ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz > update_gene2pubmed.log 2> update_gene2pubmed.err &
-$ disown
-```
-
-orthologs
-```
 $ update_ncbi ftp.ncbi.nlm.nih.gov/gene/DATA/gene_orthologs.gz > update_gene_orthologs.log 2> update_gene_orthologs.err  &
 $ disown
 ```
