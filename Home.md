@@ -1,13 +1,11 @@
 ### Get updated information
 
-genome
 ```
 $ go data/ncbi-genomes/
 $ update_ncbi ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/assembly_summary_refseq.txt > update_assembly.log 2> update_assembly.err &
 $ disown
 ```
 
-ncbigene
 ```
 $ go data/ncbigene/
 $ update_ncbi ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz > update_gene_info.log 2> update_gene_info.err &
