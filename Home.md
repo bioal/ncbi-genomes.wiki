@@ -1,3 +1,12 @@
+assembly_summary_refseq.txt を ~/data/ncbi-genomes/ に毎日ダウンロードしている.
+
+真核生物においてreferenceとなっている生物を抜き出し、FASTAファイルをダウンロードするには、
+```
+$ cat ~/data/ncbi-genomes/assembly_summary_refseq.txt | extract_organisms.pl -er > assembly_summary_refseq.eukaryote_reference
+$ cat assembly_summary_refseq.eukaryote_reference | get_faa_files.pl -o faa > download.log 2> download.err
+$ gz faa/*.gz
+```
+
 ### Get updated information
 
 ```
